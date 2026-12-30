@@ -2,7 +2,7 @@
 
 Software we needed. Software we think you might need, too (or at least might like).
 
-*We think* is doing a lot of work in that sentence. So is *might*.
+*We think* is doing a lot of work in that line. So is *might*.
 
 The word we're using for now is **principled**.
 
