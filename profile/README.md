@@ -1,18 +1,18 @@
-# aurilis
+# AURILIS SYSTEMS
 
-software we needed. software we think you might, too.
+Software we needed. Software we think you might need, too (or at least might like).
 
-*we think* is doing a lot of work in that sentence. so is *might*.
+*We think* is doing a lot of work in that sentence. So is *might*.
 
-the word we're using for now is **principled**.
+The word we're using for now is **principled**.
 
-some fair questions: which principles? whose? why us?
+Some (of the many) fair questions: which principles? whose? why us?
 
-we have ideas, and opinions, some of them strong.
+We have ideas and opinions. Some of the ideas might be bad. Some of the opinions will be strong.
 
-the honest thing to do with those is build them, put our name on them, and find out.
+The honest thing to do with those is build them, put our name on them, and find out.
 
-so, the working set:
+So, the working set:
 
 1. be willing to change our minds
 2. be willing to try to change yours
@@ -20,10 +20,10 @@ so, the working set:
 4. be willing to believe building better things is possible
 5. be willing to believe that it is worth trying to build them
 
-this happens in phases. you are looking at one of them.
+This happens in phases. You are looking at one of them.
 
 ---
 
-we're talking our book. we're also still writing it.
+We are and always will talk our book. We are also still writing it.
 
-interested in getting involved? reach out. we want to hear from you.
+Interested in getting involved? Reach out. We want to hear from you.
