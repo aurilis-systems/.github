@@ -24,6 +24,6 @@ this happens in phases. you are looking at one of them.
 
 ---
 
-<sub>we're talking our book. we're also still writing it.</sub>
+we're talking our book. we're also still writing it.
 
-<sub>interested in getting involved? reach out. we want to hear from you.</sub>
+interested in getting involved? reach out. we want to hear from you.
